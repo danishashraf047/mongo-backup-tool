@@ -1,0 +1,14 @@
+{
+  "name": "mongo-backup-tool",
+  "version": "1.0.0",
+  "description": "MongoDB backup and restore tool",
+  "main": "backup.js",
+  "scripts": {
+    "backup": "node backup.js",
+    "restore": "node restore.js"
+  },
+  "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "dotenv": "^16.3.1"
+  }
+}
